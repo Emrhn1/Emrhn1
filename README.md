@@ -1,9 +1,3 @@
-<div align="center">
-  
-  <!-- Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=520&lines=Hi+%F0%9F%91%8B+I'm+Emirhan+Erkan;Frontend+Developer;React+%26+Next.js+Enthusiast" alt="Typing SVG" />
-  </a>
 <h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
 
 ###
@@ -92,5 +86,3 @@
 </div>
 
 ###
-
-</div>
