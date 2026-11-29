@@ -52,26 +52,6 @@
 
 ###
 
-## ⭐ Featured Projects
-
-<div align="center">
-  <a href="https://github.com/Emrhn1/NextJS-Store-Project">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=NextJS-Store-Project&theme=dracula&hide_border=false" alt="NextJS Store Project" />
-  </a>
-  <a href="https://github.com/Emrhn1/Learning-Dashboard-">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=Learning-Dashboard-&theme=dracula&hide_border=false" alt="Learning Dashboard" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Emrhn1/Staj-Proje">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=Staj-Proje&theme=dracula&hide_border=false" alt="Staj Projesi" />
-  </a>
-  <a href="https://github.com/Emrhn1/GameFit">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=GameFit&theme=dracula&hide_border=false" alt="GameFit" />
-  </a>
-</div>
-
 ###
 
 ## 📊 GitHub Statistics
