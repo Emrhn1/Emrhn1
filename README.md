@@ -4,166 +4,93 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=520&lines=Hi+%F0%9F%91%8B+I'm+Emirhan+Erkan;Frontend+Developer;React+%26+Next.js+Enthusiast" alt="Typing SVG" />
   </a>
+<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
 
-  <!-- Social Badges -->
-  <p>
-    <a href="https://www.linkedin.com/in/emirhan-erkan-0aa03424b/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:oyuncut80@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-    <a href="https://emirhan-erkan.vercel.app">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-    </a>
-  </p>
+###
 
-  <!-- Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=Emrhn1&style=for-the-badge&color=38BDF8" alt="Profile Views"/>
-  
+<p data-importer="text" align="left">Hi, my name is Emirhan an Computer Engineering Student. I'm working on improving my skills in web development.</p>
+
+###
+
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=Emrhn1.Emrhn1&"  />
 </div>
 
----
+###
 
-## 👨‍💻 About Me
-
-```javascript
-const emirhan = {
-    location: "Turkey 🇹🇷",
-    education: "Computer Engineering Student",
-    currentFocus: ["React", "Next.js", "Redux Toolkit"],
-    askMeAbout: ["Web Dev", "UI/UX", "JavaScript"],
-    funFact: "I debug with console.log and I'm proud of it 😄"
-};
-```
-
-- 🔭 Currently working on **Big E-Commerce Site**
-- 🌱 Learning **React**, **Next.js**, **Redux Toolkit**
-- 🎯 2026 Goal:  Become a professional **Frontend Developer**
-- ⚡ Fun fact: I love combining creativity with code! 
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://camo.githubusercontent.com/43de341c9b8b09764cc735349316e938d77a1da3751ae8bfaec066e3c3450bec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d3336373041303f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d666664643534)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="60" alt="anaconda logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="60" alt="npm logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="60" alt="redux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="60" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="60" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="60" alt="webstorm logo"  />
 </div>
 
----
+###
 
-## 📊 GitHub Statistics
-
-<div align="center">
-  
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Emrhn1&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Emrhn1&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=38BDF8"/>
-
+<div data-importer="socials" align="center">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
 </div>
 
-<div align="center">
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Emrhn1&theme=react&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=FF6B6B&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+###
 
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=Emrhn1&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/Emrhn1/Emrhn1/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Emrhn1&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph"/>
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emrhn1/Emrhn1/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Emrhn1/Emrhn1/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Emrhn1/Emrhn1/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
+
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Emrhn1/Emrhn1/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Emrhn1/Emrhn1/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
 </div>
 
----
+###
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=Emrhn1&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=5" alt="GitHub Trophies"/>
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://i.imgflip.com/b6zeq0.jpg"  />
 </div>
 
----
+###
 
-## ⭐ Featured Projects
-
-<div align="center">
-  
-  <a href="https://github.com/Emrhn1/NextJS-Store-Project">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=NextJS-Store-Project&theme=react&hide_border=true&bg_color=0D1117" alt="NextJS Store Project"/>
-  </a>
-  <a href="https://github.com/Emrhn1/Learning-Dashboard-">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=Learning-Dashboard-&theme=react&hide_border=true&bg_color=0D1117" alt="Learning Dashboard"/>
-  </a>
-  
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=false&text=%22Thanks%20for%20stopping%20by%20%E2%80%94%20let%E2%80%99s%20build%20something%20great.%22&fontSize=20&fontColor=FFFFFF&fontAlign=50&fontAlignY=25&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
 </div>
 
-<div align="center">
-  
-  <a href="https://github.com/Emrhn1/Staj-Proje">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=Staj-Proje&theme=react&hide_border=true&bg_color=0D1117" alt="Staj Projesi"/>
-  </a>
-  <a href="https://github.com/Emrhn1/GameFit">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Emrhn1&repo=GameFit&theme=react&hide_border=true&bg_color=0D1117" alt="GameFit"/>
-  </a>
+###
 
-</div>
-
----
-
-## 🎯 2026 Goals
-
-- [ ] Become a professional **Frontend Developer**
-- [ ] Build 5+ portfolio-ready projects
-- [ ] Master clean code & best practices
-- [ ] Contribute to open source projects
-- [ ] Start writing tech blog posts
-
----
-
-## 🎨 Hobbies & Interests
-
-<div align="center">
-
-🎮 Gaming | 💻 Web Dev | 📚 Reading | 🚴 Cycling | ⚽ Football
-
-</div>
-
----
-
-## 📫 Let's Connect!
-
-<div align="center">
-  
-  <a href="mailto:oyuncut80@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/emirhan-erkan-0aa03424b/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.emirhanerkan.com/tr">
-    <img src="https://img.shields.io/badge/Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  
-</div>
-
----
-
-<div align="center">
-  <b>⭐ If you like my projects, give them a star! </b>
 </div>
