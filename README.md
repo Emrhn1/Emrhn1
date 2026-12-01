@@ -67,6 +67,16 @@
 
 ###
 
+## 👾 Pac-Man Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emrhn1/Emrhn1/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Emrhn1/Emrhn1/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Emrhn1/Emrhn1/output/pacman-contribution-graph.svg">
+</picture>
+
+###
+
 ## 🎯 2026 Goals
 
 - [ ] Become a professional frontend developer
